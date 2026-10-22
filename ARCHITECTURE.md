@@ -1,5 +1,3 @@
-# ARCHITECTURE
-
 ## Core requirements
 
 The application provides five main functional areas:
