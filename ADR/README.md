@@ -1,0 +1,15 @@
+# Architectural Decision Records
+
+ADRs record why a significant decision was made, including alternatives and trade-offs. The architecture pages describe the resulting design. These records reflect the current project choices and rationale from the supplied requirements and implementations; they are not historical meeting minutes.
+
+| Record | Decision | Status |
+| --- | --- | --- |
+| [ADR-0001](0001-modular-monolith.md) | Modular Go monolith | Accepted |
+| [ADR-0002](0002-mobile-framework.md) | Kotlin Multiplatform and Compose Multiplatform | Accepted |
+| [ADR-0003](0003-database-and-persistence.md) | PostgreSQL, pgx, sqlc, Goose | Accepted |
+| [ADR-0004](0004-passwordless-authentication.md) | Email OTP and rotating sessions | Accepted |
+| [ADR-0005](0005-local-card-recognition.md) | On-device recognition and user confirmation | Accepted; mobile integration pending |
+| [ADR-0006](0006-object-storage.md) | SeaweedFS | Accepted; integration pending |
+| [ADR-0007](0007-api-and-deployment.md) | REST, Traefik, Docker Compose | Accepted |
+
+For a new decision, use **Status**, **Context**, **Alternatives**, **Decision**, and **Consequences**. If a decision changes materially, record a new ADR and mark the previous one superseded rather than rewriting the old rationale.

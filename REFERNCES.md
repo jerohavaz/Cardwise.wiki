@@ -1,3 +1,0 @@
-- https://developer.apple.com/design/human-interface-guidelines
-- https://tcgdex.dev/
-- https://www.scrapingbee.com/blog/pokemon-card-api/#1-pokemontcgio
