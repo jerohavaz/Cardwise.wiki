@@ -62,7 +62,7 @@ sequenceDiagram
     API-->>App: Challenge ID and timing
     User->>App: Enter code
     App->>API: Verify challenge
-    API->>DB: Validate and consume code, create/find user, create session (transaction)
+    API->>DB: Validate and consume code; create/find user; create session (transaction)
     API-->>App: Access token, refresh token, onboarding flag
     opt Onboarding required
         App->>API: Claim username (Bearer JWT)
@@ -124,7 +124,7 @@ sequenceDiagram
     participant Inventory as Inventory domain
     participant DB as PostgreSQL
     Recipient->>Inventory: Accept pending offer
-    Inventory->>DB: Begin transaction, lock offer and inventory rows
+    Inventory->>DB: Begin transaction; lock offer and inventory rows
     Inventory->>Inventory: Verify recipient, status, ownership and quantities
     alt Valid offer
         Inventory->>DB: Transfer quantities and mark accepted
@@ -132,7 +132,7 @@ sequenceDiagram
         Inventory-->>Recipient: Accepted
     else Invalid or stale offer
         Inventory->>DB: Rollback
-        Inventory-->>Recipient: Error, no ownership changes
+        Inventory-->>Recipient: Error; no ownership changes
     end
 ```
 
@@ -171,4 +171,4 @@ Docker Compose starts PostgreSQL and the backend. `pre_start` hooks run provisio
 
 Zap uses readable development logs and structured production logs. Focused unit tests cover pure logic; PostgreSQL integration tests exercise real SQL, HTTP, concurrency, rollback, migrations, and session behavior with simulated email delivery. GitHub Actions checks generated files, dependencies, formatting, lint, race-enabled tests, and compilation. CI configuration exists; test results are not asserted here. See the backend README for commands and local test database setup.
 
-See [ADR-0001](ADR/0001-modular-monolith.md), [ADR-0003](ADR/0003-database-and-persistence.md), [ADR-0004](ADR/0004-passwordless-authentication.md), [ADR-0006](ADR/0006-object-storage.md), and [ADR-0007](ADR/0007-api-and-deployment.md).
+See [ADR-0001](ADR-0001-modular-monolith), [ADR-0003](ADR-0003-database-and-persistence), [ADR-0004](ADR-0004-passwordless-authentication), [ADR-0006](ADR-0006-object-storage), and [ADR-0007](ADR-0007-api-and-deployment).

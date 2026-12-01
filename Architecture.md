@@ -81,7 +81,7 @@ Collection and trading belong together initially because trade acceptance change
 
 ## Further documentation
 
-- [Backend](Backend.md): application internals, authentication, persistence, and trading.
-- [Frontend](Frontend.md): mobile structure and on-device recognition.
-- [UI Features](UI-Features.md): functional scope.
-- [ADRs](ADR/README.md): technology choices and their consequences.
+- [Backend](Backend): application internals, authentication, persistence, and trading.
+- [Frontend](Frontend): mobile structure and on-device recognition.
+- [UI Features](UI-Features): functional scope.
+- [ADRs](ADR): technology choices and their consequences.

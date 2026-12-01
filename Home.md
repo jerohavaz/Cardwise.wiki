@@ -8,11 +8,11 @@ The project targets Android and iOS, with a shared Kotlin UI, a Go backend, and 
 
 | Page | Purpose |
 | --- | --- |
-| [UI Features](UI-Features.md) | Functional requirements and user interactions |
-| [Architecture](Architecture.md) | Overall system design, domains, and technology choices |
-| [Backend](Backend.md) | API, persistence, authentication, trading, and deployment |
-| [Frontend](Frontend.md) | Mobile architecture, design system, and recognition pipeline |
-| [Architectural Decision Records](ADR/README.md) | Decisions, alternatives, and trade-offs |
+| [UI Features](UI-Features) | Functional requirements and user interactions |
+| [Architecture](Architecture) | Overall system design, domains, and technology choices |
+| [Backend](Backend) | API, persistence, authentication, trading, and deployment |
+| [Frontend](Frontend) | Mobile architecture, design system, and recognition pipeline |
+| [Architectural Decision Records](ADR) | Decisions, alternatives, and trade-offs |
 
 ## Project status
 

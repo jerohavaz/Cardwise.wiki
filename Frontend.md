@@ -37,7 +37,7 @@ Organize code by feature (authentication, Pokédex, collection, trading, friends
 
 ## Navigation and sessions
 
-An authentication gate should lead to email sign-in, code verification, and username onboarding when needed. After onboarding, use the existing five-tab navigation and shared theme. See [UI Features](UI-Features.md) for user journeys.
+An authentication gate should lead to email sign-in, code verification, and username onboarding when needed. After onboarding, use the existing five-tab navigation and shared theme. See [UI Features](UI-Features) for user journeys.
 
 - Use the backend's versioned REST/JSON contract, with typed request/response models derived from or checked against OpenAPI.
 - Keep access tokens short-lived and store refresh credentials in platform-backed secure storage (Android Keystore-backed storage / iOS Keychain). Do not log either token.
@@ -93,4 +93,4 @@ Before integration is considered complete, validate bundle compatibility and car
 
 Keep shared logic tests in `commonTest` and native tests where platform APIs require them. The scanner prototype has preprocessing tests and a model-bundle validation script. Extend tests to cover session restoration/refresh, UI state, card candidate confirmation, and native camera/inference behavior. Use real-device checks on Android and iOS for camera and recognition.
 
-See [ADR-0002](ADR/0002-mobile-framework.md) and [ADR-0005](ADR/0005-local-card-recognition.md).
+See [ADR-0002](ADR-0002-mobile-framework) and [ADR-0005](ADR-0005-local-card-recognition).

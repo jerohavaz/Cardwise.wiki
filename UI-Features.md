@@ -1,6 +1,6 @@
 # UI Features
 
-This page defines the intended user-facing functionality. It is a functional specification, not a list of completed screens. The [Frontend](Frontend.md) page explains how these features are implemented or planned.
+This page defines the intended user-facing functionality. It is a functional specification, not a list of completed screens. The [Frontend](Frontend) page explains how these features are implemented or planned.
 
 ## Navigation
 
