@@ -62,7 +62,7 @@ sequenceDiagram
     API-->>App: Challenge ID and timing
     User->>App: Enter code
     App->>API: Verify challenge
-    API->>DB: Validate and consume code; create/find user; create session (transaction)
+    API->>DB: Validate and consume code, create/find user, create session (transaction)
     API-->>App: Access token, refresh token, onboarding flag
     opt Onboarding required
         App->>API: Claim username (Bearer JWT)
@@ -124,7 +124,7 @@ sequenceDiagram
     participant Inventory as Inventory domain
     participant DB as PostgreSQL
     Recipient->>Inventory: Accept pending offer
-    Inventory->>DB: Begin transaction; lock offer and inventory rows
+    Inventory->>DB: Begin transaction, lock offer and inventory rows
     Inventory->>Inventory: Verify recipient, status, ownership and quantities
     alt Valid offer
         Inventory->>DB: Transfer quantities and mark accepted
@@ -132,7 +132,7 @@ sequenceDiagram
         Inventory-->>Recipient: Accepted
     else Invalid or stale offer
         Inventory->>DB: Rollback
-        Inventory-->>Recipient: Error; no ownership changes
+        Inventory-->>Recipient: Error, no ownership changes
     end
 ```
 
