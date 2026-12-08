@@ -17,3 +17,5 @@
   - [0005 · Local Card Recognition](ADR-0005-local-card-recognition)
   - [0006 · Object Storage](ADR-0006-object-storage)
   - [0007 · API and Deployment](ADR-0007-api-and-deployment)
+  - [0008 · HTTP Client](ADR-0008-http-client)
+  - [0009 · Secure Token Storage](ADR-0009-secure-token-storage)

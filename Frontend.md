@@ -12,13 +12,14 @@ app/frontend/
 │   └── src/
 │       ├── commonMain/     # Shared Compose UI and design system
 │       ├── androidMain/    # Android-specific code
+│       ├── androidDeviceTest/ # Android tests on emulator/device
 │       ├── iosMain/        # iOS-specific code
 │       └── commonTest/     # Shared tests
 ├── gradle/
 └── build.gradle.kts
 ```
 
-The main app contains reusable Cardwise theme, typography, shapes, icons, navigation bar, cards, buttons, inputs, sheets, and price components. It uses Material 3 and includes Vico for charting. The root `App.kt` still displays the starter screen; complete feature navigation, authenticated API integration, and scanner integration are planned. The main repo also contains a manually triggered iOS build workflow producing an unsigned IPA; signing and device installation are separate concerns.
+The main app contains reusable Cardwise theme, typography, shapes, icons, navigation bar, cards, buttons, inputs, sheets, and price components. It uses Material 3 and includes Vico for charting. The `cardwise.api` package contains the REST client and secure token storage ([ADR-0008](ADR-0008-http-client), [ADR-0009](ADR-0009-secure-token-storage)); no screen uses it yet. The root `App.kt` still displays the starter screen; complete feature navigation, authenticated screens, and scanner integration are planned. The main repo also contains a manually triggered iOS build workflow producing an unsigned IPA; signing and device installation are separate concerns.
 
 ## Application design (planned)
 
@@ -33,7 +34,7 @@ flowchart LR
     SCAN --> NATIVE[Native camera / OCR / ONNX]
 ```
 
-Organize code by feature (authentication, Pokédex, collection, trading, friends, profile) as functionality grows. Keep presentation and state transitions separate from network and native integrations, but avoid mandatory repository layers for trivial calls. The main app has lifecycle/ViewModel Compose dependencies; a final navigation library, HTTP client, and dependency-injection approach have not been established in the supplied source.
+Organize code by feature (authentication, Pokédex, collection, trading, friends, profile) as functionality grows. Keep presentation and state transitions separate from network and native integrations, but avoid mandatory repository layers for trivial calls. The main app has lifecycle/ViewModel Compose dependencies; the HTTP client is Ktor ([ADR-0008](ADR-0008-http-client)); a final navigation library and dependency-injection approach have not been established.
 
 ## Navigation and sessions
 
